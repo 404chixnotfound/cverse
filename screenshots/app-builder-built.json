@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "CreatorVerse NG — Build. Showcase. Collaborate.",
+      "hasCanvas": false,
+      "bodyTextLen": 2346,
+      "bodyTextHash": "7285b560b51f4107c2eddf483096bb90e9fe8b24e51c2535ab77980a7cb4b8ac",
+      "bodyTextPrefix": "Skip to content C CreatorVerse NG Discover Pricing Questions Ent",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "CreatorVerse NG — Build. Showcase. Collaborate.",
+      "hasCanvas": false,
+      "bodyTextLen": 2328,
+      "bodyTextHash": "97b4ffeb17615f2f4f5e5573cec8f403bdaf53e1bd2ddcae96cfc86c4fb6c908",
+      "bodyTextPrefix": "Skip to content C CreatorVerse NG Discover Enter studio For deve",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

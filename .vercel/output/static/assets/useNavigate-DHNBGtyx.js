@@ -1,0 +1,1 @@
+import{_ as e,f as t,h as n}from"./studio-store-DuE_Q_DQ.js";var r=e(n(),1);function i(e){let n=t();return r.useCallback(t=>n.navigate({...t,from:t.from??e?.from}),[e?.from,n])}export{i as t};
